@@ -31,34 +31,10 @@ This wiki is your home base for mastering **modern data engineering, analytics, 
 - **GitHub** 
 - **DevOps** 
 
----
-##  Modern Data Engineering Lifecycle
+###  **Modern Data Engineering Lifecycle**
 
-This section explores the key components that form the backbone of a reliable and scalable data platform.
-
-###  **Data Ingestion**
-- Batch ingestion: files, databases, APIs
-- Streaming ingestion: Kafka, Event Hubs, Pub/Sub
-- Tools: ADF, Kafka Connect, Flink, Spark Streaming
-
-###  **Data Quality**
-- Schema validation and data profiling
-- Missing data handling, deduplication
-- Tools: Great Expectations, Deequ, dbt tests
-
-###  **Data Observability**
-- Monitoring pipeline health and SLAs
-- Lineage tracking and anomaly detection
-- Tools: Monte Carlo, Databand, OpenLineage
-
-###  **Data Transformation**
-- ELT vs ETL strategies
-- SQL transformations, Spark jobs, dbt workflows
-- Partitioning, bucketing, optimization techniques
-
-###  **Data Orchestration**
-- Workflow scheduling and dependency management
-- Tools: Apache Airflow, Azure Data Factory, Prefect
-- Best practices: retries, alerts, modular DAGs
-
-Happy Learning! 
+- **Data Ingestion**
+- **Data Quality**
+- **Data Observability**
+- **Data Transformation**
+- **Data Orchestration**

@@ -42,7 +42,8 @@ Understanding how data enters your systems is foundational to designing scalable
 
 ### Batch vs. Streaming Ingestion
 
-Most data is naturally generated as a continuous stream, even if we often process it in larger segments called **batches**. Batch ingestion collects and transfers data at scheduled intervals or once a certain volume is reached. This method has long been the standard, especially for reporting and training machine learning models, due to its simplicity and reliability.
+Most data is naturally generated as a continuous stream, even if we often process it in larger segments called **batches**. 
+**Batch ingestion** collects and transfers data at scheduled intervals or once a certain volume is reached. This method has long been the standard, especially for reporting and training machine learning models, due to its simplicity and reliability.
 
 **Streaming ingestion**, by contrast, delivers data in near real-time—within seconds or milliseconds of creation. This approach supports more immediate insights and reactions, enabling use cases like fraud detection, real-time dashboards, or continuous model training.
 

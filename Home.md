@@ -33,8 +33,11 @@ This wiki is your home base for mastering **modern data engineering, analytics, 
 
 ###  **Modern Data Engineering Lifecycle**
 
+- **Data Discovery**
 - **Data Ingestion**
 - **Data Quality**
-- **Data Observability**
 - **Data Transformation**
 - **Data Orchestration**
+- **Data Security**
+- **Data Storage**
+- **Data Observability**

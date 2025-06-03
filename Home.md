@@ -1,4 +1,4 @@
-#  Welcome to the Data Engineering & Cloud Analytics Wiki
+#  Welcome to the Data Engineering Class
 
 This wiki is your home base for mastering **modern data engineering, analytics, and cloud architecture**. Whether you're just getting started or aiming to go pro, you'll find curated lessons, hands-on guides, and real-world project insights here.
 

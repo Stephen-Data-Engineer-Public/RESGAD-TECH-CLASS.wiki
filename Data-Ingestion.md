@@ -39,9 +39,6 @@ When planning or implementing ingestion pipelines, keep these engineering questi
 
 Understanding how data enters your systems is foundational to designing scalable, efficient pipelines. Two major paradigms influence ingestion architecture: **batch vs. streaming**
 
-
-### Batch vs. Streaming Ingestion
-
 Most data is naturally generated as a continuous stream, even if we often process it in larger segments called batches. 
 
 **Batch ingestion** collects and transfers data at scheduled intervals or once a certain volume is reached. This method has long been the standard, especially for reporting and training machine learning models, due to its simplicity and reliability.

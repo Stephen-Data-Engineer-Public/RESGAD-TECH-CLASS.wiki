@@ -34,11 +34,11 @@ When planning or implementing ingestion pipelines, keep these engineering questi
 - **Do streaming inputs require pre-processing?**  
   In some cases, it may be useful to apply transformations *in-flight*, directly within the data stream before it lands in your system.
 
-### Data Ingestion Patterns: Batch vs. Streaming and Push vs. Pull
+---
+### Data Ingestion Patterns: Batch vs. Streaming
 
 Understanding how data enters your systems is foundational to designing scalable, efficient pipelines. Two major paradigms influence ingestion architecture: **batch vs. streaming**
 
----
 
 ### Batch vs. Streaming Ingestion
 

@@ -48,4 +48,3 @@ Most data is naturally generated as a continuous stream, even if we often proces
 
 **Streaming ingestion**, by contrast, delivers data in near real-time—within seconds or milliseconds of creation. This approach supports more immediate insights and reactions, enabling use cases like fraud detection, real-time dashboards, or continuous model training.
 
----

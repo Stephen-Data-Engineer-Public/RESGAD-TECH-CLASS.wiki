@@ -7,13 +7,13 @@ This wiki is your home base for mastering **modern data engineering, analytics, 
 ## Topics
 
 ###  **Databases & Query Languages**
-- **SQL** – 
-- **Snowflake** – 
+- **SQL** 
+- **Snowflake** 
 
 ###  **Programming Languages**
-- **Python** – 
-- **PySpark** – 
-- **Scala** – 
+- **Python** 
+- **PySpark** 
+- **Scala** 
 
 ### ☁️ **Cloud Platforms & Architectures**
 - **Azure Architecture**
@@ -26,10 +26,10 @@ This wiki is your home base for mastering **modern data engineering, analytics, 
 - **Apache Kafka** 
 
 ###  **Tools & Ecosystem**
-- **Databricks** –
-- **Power BI** –
-- **GitHub** – 
-- **DevOps** – CI/CD pipelines, infrastructure as code, automation
+- **Databricks**
+- **Power BI** 
+- **GitHub** 
+- **DevOps** 
 
 ---
 

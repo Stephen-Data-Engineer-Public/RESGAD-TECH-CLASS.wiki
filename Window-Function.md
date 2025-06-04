@@ -3,3 +3,44 @@
 Picture your data like a long train, where each coach represents a specific group—such as a department, category, or region.
 
 **Window Functions** let you apply calculations (like totals, averages, or rankings) **within each coach** separately, without breaking the train apart. The magic is: it's still one unified dataset, but each part gets its own focused analysis.
+
+Both **GROUP BY** and **Window Functions** are used for grouping and aggregation—but they work differently.
+
+#### **Group By**
+- Aggregates data by collapsing rows into summary rows.
+- You only get one result per group.
+- Ideal when you just want totals or averages per group.
+
+Example:
+```sql
+SELECT department, SUM(salary)
+FROM employees
+GROUP BY department;
+```
+This returns one row per department—you no longer see individual employees.
+
+Window Functions
+Perform calculations across a group of rows (a window) but preserve each individual row.
+
+You can still see all columns and all rows.
+
+Ideal for things like rankings, running totals, or comparing a row to its group.
+
+Example:
+
+sql
+Copy
+Edit
+SELECT 
+  employee_name,
+  department,
+  salary,
+  RANK() OVER (PARTITION BY department ORDER BY salary DESC) AS dept_rank
+FROM employees;
+This shows every employee, plus their rank within their department—without collapsing the data.
+
+🧠 When to Use Which?
+Use GROUP BY when you want summary-level data.
+
+Use Window Functions when you want row-level insights with group context.
+

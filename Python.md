@@ -7,7 +7,7 @@ Why a dictionary?
 
 - A dictionary allows us to store key-value pairs, making the data self-describing.
 - Each field (e.g., 'id', 'value') has a label (the key), which makes the data easier to work with when analyzing, transforming, or loading it into other systems.
-- This mirrors the structure of typical records in databases, JSON APIs, or tabular formats like CSV.
+- This mirrors the structure of typical records in databases or tabular formats.
 
 **2. Determine the Number of Records**
 The function accepts a num_records parameter so the number of records is flexible. This allows you to generate as little or as much data as needed (within reason).

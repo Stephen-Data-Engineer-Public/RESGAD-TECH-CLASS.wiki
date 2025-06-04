@@ -18,6 +18,19 @@ FROM employees
 GROUP BY department;
 ```
 This returns one row per department—you no longer see individual employees.
+<html>
+<body>
+<!--StartFragment--><html><head></head><body>
+employee | department | sales | dept_total_sales
+-- | -- | -- | --
+Alice | A | 100 | 300
+Bob | A | 200 | 300
+Carol | B | 150 | 450
+Dave | B | 300 | 450
+
+</body></html><!--EndFragment-->
+</body>
+</html>
 
 **Window Functions**
 - Perform calculations across a group of rows (a window) but preserve each individual row.

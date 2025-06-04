@@ -6,6 +6,14 @@ Picture your data like a long train, where each coach represents a specific grou
 
 Both **GROUP BY** and **Window Functions** are used for grouping and aggregation—but they work differently.
 
+**Sample data**
+
+| employee | department | sales |
+|----------|------------|-------|
+| Alice    | A          | 100   |
+| Bob      | A          | 200   |
+| Carol    | B          | 150   |
+| Dave     | B          | 300   |
 #### **Group By**
 - Aggregates data by collapsing rows into summary rows.
 - You only get one result per group.
@@ -18,19 +26,12 @@ FROM employees
 GROUP BY department;
 ```
 This returns one row per department—you no longer see individual employees.
-<html>
-<body>
-<!--StartFragment--><html><head></head><body>
-employee | department | sales | dept_total_sales
--- | -- | -- | --
-Alice | A | 100 | 300
-Bob | A | 200 | 300
-Carol | B | 150 | 450
-Dave | B | 300 | 450
 
-</body></html><!--EndFragment-->
-</body>
-</html>
+|department | total_sales|
+|-----------|------------|
+|    A      |     300    |
+|    B      |     450    |
+
 
 **Window Functions**
 - Perform calculations across a group of rows (a window) but preserve each individual row.

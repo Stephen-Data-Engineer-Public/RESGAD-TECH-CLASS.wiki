@@ -1,22 +1,21 @@
 ## Understanding the Sample Data Generator Function
-When building a function to generate sample data, it’s important to consider structure, flexibility, and practical processing needs. Here's a breakdown of the design choices made:
+When building a function to generate sample data, it’s important to consider structure, flexibility, and practical processing needs. Here's a breakdown of the design choices we made:
 
 **1. Define the Data Structure**
 We represent each individual data record as a dictionary in Python.
-Why a dictionary?
+**Why a dictionary?**
 
-- A dictionary allows us to store key-value pairs, making the data self-describing.
+- A dictionary allows us to store key-value pairs, making the data self-describing like column name and value in tabular formats.
 - Each field (e.g., 'id', 'value') has a label (the key), which makes the data easier to work with when analyzing, transforming, or loading it into other systems.
-- This mirrors the structure of typical records in databases or tabular formats.
 
 **2. Determine the Number of Records**
 The function accepts a num_records parameter so the number of records is flexible. This allows you to generate as little or as much data as needed (within reason).
 
-To prevent misuse or performance issues, we include a limit of 200 records. This safeguard ensures the function remains lightweight and manageable.
+To prevent performance issues, we include a limit of 200 records. This ensures the function remains lightweight and manageable.
 
 **3. Use a Container to Hold Records**
 We use a list to collect all generated records.
-Why a list?
+**Why a list?**
 
 - A list is ideal for holding an ordered sequence of items — in this case, dictionaries.
 - It allows easy iteration over the records, which is essential for batch processing.
@@ -26,7 +25,7 @@ Why a list?
 A for loop runs num_records times, generating a new dictionary during each iteration. This record is then appended to the list, building our dataset step-by-step.
 
 **5. Function Purpose: Simulating a Lightweight Data Source**
-Think of this function as a mock database or a stand-in for real-time data ingestion. It simulates structured data that you can use for:
+Think of this function as a sample database. It simulates structured data that you can use for:
 
 - Testing transformation logic
 - Experimenting with batch processing

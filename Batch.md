@@ -24,14 +24,14 @@ However, batch ingestion also comes with certain drawbacks:
 ### Common Use Cases for Batch Data Ingestion
 Batch ingestion is a foundational approach in many data engineering workflows, particularly where large volumes of data need to be processed efficiently and at scheduled intervals. It plays a critical role in several key areas:
 
-- **Business Intelligence and Reporting: **
+- **Business Intelligence and Reporting:**
 Batch ingestion ensures that data platforms like data warehouses and data lakes are consistently refreshed with the latest transactional and operational data. This supports BI tools in delivering up-to-date dashboards, reports, and KPI tracking. By grouping data for processing, it becomes easier to transform and structure information for querying and decision-making.
 
-- **ETL Pipelines: **
+- **ETL Pipelines:**
 In traditional Extract, Transform, Load (ETL) processes, batch ingestion helps manage data workflows where inputs from multiple systems are cleansed and standardized before loading. This is especially effective for handling large, complex datasets during:
   - **Data consolidation** (*combining data from different sources into one place for easier access and analysis*)
   - **Data migration** (*moving data from one system or platform to another—for example, from an old database to a new cloud service*)
   - **System integration** (*connecting different systems so they can work together and share data seamlessly*)
 
-- **Data Backup and Archiving: **
+- **Data Backup and Archiving:**
 Batch ingestion is also a practical method for scheduling routine backups and long-term archiving. These processes capture and store data snapshots at defined intervals, helping organizations safeguard against data loss and maintain historical records for compliance or auditing purposes. It also aids in reducing active storage load by moving infrequently accessed data to more cost-effective solutions.

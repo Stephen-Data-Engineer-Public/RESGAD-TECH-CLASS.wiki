@@ -21,8 +21,8 @@ Both **GROUP BY** and **Window Functions** are used for grouping and aggregation
 
 Example:
 ```sql
-SELECT department, SUM(salary)
-FROM employees
+SELECT department, SUM(sales) AS total_sales
+FROM sales
 GROUP BY department;
 ```
 This returns one row per department—you no longer see individual employees.
@@ -41,12 +41,9 @@ This returns one row per department—you no longer see individual employees.
 Example:
 
 ```sql
-SELECT 
-  employee_name,
-  department,
-  salary,
-  RANK() OVER (PARTITION BY department ORDER BY salary DESC) AS dept_rank
-FROM employees;
+SELECT employee, department, sales,
+       SUM(sales) OVER (PARTITION BY department) AS dept_total_sales
+FROM sales;
 ```
 This shows every employee, plus their rank within their department—without collapsing the data.
 

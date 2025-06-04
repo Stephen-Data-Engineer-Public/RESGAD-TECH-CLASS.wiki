@@ -1,7 +1,9 @@
 # Table of Contents
 - [[Home]]
+- [[Query Languages: SQL Introduction|Basic SQL]]
+- [[SQL: Window Function|Basic SQL]]
 - [[Programming Languages: Python Introduction|Basic Python]]
-- [[Programming Languages: Python: Data Structures|Data Structures]]
+- [[Python: Data Structures|Data Structures]]
 - [[Data Ingestion]]
 - [[Data Ingestion: Batch Mode|Batch]]
 - [[Data Ingestion: Batch: Python|Python Batch]]

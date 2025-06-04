@@ -19,28 +19,20 @@ GROUP BY department;
 ```
 This returns one row per department—you no longer see individual employees.
 
-Window Functions
-Perform calculations across a group of rows (a window) but preserve each individual row.
-
-You can still see all columns and all rows.
-
-Ideal for things like rankings, running totals, or comparing a row to its group.
+**Window Functions**
+- Perform calculations across a group of rows (a window) but preserve each individual row.
+- You can still see all columns and all rows.
+- Ideal for things like rankings, running totals, or comparing a row to its group.
 
 Example:
 
-sql
-Copy
-Edit
+```sql
 SELECT 
   employee_name,
   department,
   salary,
   RANK() OVER (PARTITION BY department ORDER BY salary DESC) AS dept_rank
 FROM employees;
+```
 This shows every employee, plus their rank within their department—without collapsing the data.
-
-🧠 When to Use Which?
-Use GROUP BY when you want summary-level data.
-
-Use Window Functions when you want row-level insights with group context.
 

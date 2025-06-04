@@ -1,6 +1,6 @@
 # Table of Contents
 - [[Home]]
-- [[Programming Languages: Python|Basic Python]]
+- [[Programming Languages: Python Introduction|Basic Python]]
 - [[Programming Languages: Python: Data Structures|Data Structures]]
 - [[Data Ingestion]]
 - [[Data Ingestion: Batch|Batch]]

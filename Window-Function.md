@@ -50,3 +50,10 @@ FROM employees;
 ```
 This shows every employee, plus their rank within their department—without collapsing the data.
 
+
+|employee | department | sales | dept_total_sales|
+|---------|----------- |------ | ----------------|
+|  Alice  |     A      |  100  |     300         |
+|  Bob    |     A      |  200  |     300         |
+|  Carol  |     B      |  150  |     450         |
+|  Dave   |     B      |  300  |     450         |

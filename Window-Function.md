@@ -54,3 +54,8 @@ This shows every employee, plus their rank within their department—without col
 |  Bob    |     A      |  200  |     300         |
 |  Carol  |     B      |  150  |     450         |
 |  Dave   |     B      |  300  |     450         |
+
+**Reminder:**
+The query first gathers data (_FROM_), filters rows (_WHERE_), groups data (**GROUP BY**), and then computes values (_**SELECT**_).
+
+Window functions only appear during the "compute" step, so trying to use them earlier is like asking for the result of a calculation before it’s been done.

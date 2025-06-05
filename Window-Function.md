@@ -5,15 +5,15 @@ Picture your data like a long train, where each coach represents a specific grou
 **Window Functions** let you apply calculations (like totals, averages, or rankings) **within each coach** separately, without breaking the train apart. The magic is: it's still one unified dataset, but each part gets its own focused analysis.
 
 -------
-### Types of Window Functions
+## Types of Window Functions
  The windowing functions can be divided into several types:
-- **Ranking functions:** This type of function adds a ranking for each row or divides the rows into buckets.
+- **Ranking functions:** This type of function adds a ranking for each row or divides the rows into buckets. The include (**ROW_NUMBER**, **RANK**, **DENSE_RANK**, and **NTILE**)
 - **Window aggregates:** This function allows you to calculate summary values in a nonaggregated query.
 - **Accumulating aggregates:** Accumulating aggregates are just aggregate window functions (like SUM, AVG, COUNT) with a window frame that grows; meaning it accumulates values over a defined range.
 - **Analytic (Offset) functions:** Several new scalar functions, four of which are almost magical!
 
-
-
+### Ranking functions:
+The ranking functions—ROW_NUMBER, RANK, DENSE_RANK, and NTILE
 
 
 ###      Window Functions vs GROUP BY 

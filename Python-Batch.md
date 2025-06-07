@@ -1,3 +1,8 @@
+
+![image](https://github.com/user-attachments/assets/a38e92eb-9be6-4711-b9b1-7df0332f286e)
+
+
+
 ## Understanding the Sample Data Generator Function
 When building a function to generate sample data, it’s important to consider structure, flexibility, and practical processing needs. Here's a breakdown of the design choices we made:
 

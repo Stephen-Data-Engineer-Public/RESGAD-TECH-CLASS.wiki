@@ -104,3 +104,12 @@ Each record is represented as a dictionary. The function creates a new transform
 
 **3. Calculated Field Addition**
 The transformation adds a new field, 'transformed_value', which is computed as the original 'value' multiplied by 1.1. This illustrates how derived data or feature engineering can be integrated into the pipeline.
+
+
+```python
+import pandas as pd
+
+def load_data(transformed_records):
+    df = pd.DataFrame(transformed_records)
+    return df
+```

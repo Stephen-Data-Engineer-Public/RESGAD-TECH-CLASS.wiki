@@ -4,7 +4,7 @@ It generates random sample data, processes it in chunks (batches), applies a sim
 
 ![image](https://github.com/user-attachments/assets/abf8f61f-beca-4662-8d8f-a4f0ea093cae)
 
-### Function Overview
+### Below is a high-level overview of the key functions used in this ETL pipeline:
 
 - **`generate_mock_data(num_records)`**  
   Creates a list of mock records, each with a random `id` and `value`. This simulates incoming raw data.

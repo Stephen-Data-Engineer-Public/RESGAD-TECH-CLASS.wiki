@@ -21,7 +21,7 @@ It generates random sample data, processes it in chunks (batches), applies a sim
 - **`main()`**  
   Orchestrates the ETL flow: generates data, processes it in batches, transforms each batch, and "loads" it.
 
-#### Generate Sample Data Function
+### **Generate Sample Data Function**
 
 ```python
 import random

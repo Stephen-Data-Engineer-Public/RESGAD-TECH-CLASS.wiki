@@ -117,3 +117,14 @@ def load_data(transformed_records):
     df.to_csv("transformed_data.csv", index=False)
     return df
 ```
+
+**Design Considerations for load data Function:**
+
+**1. Structured Output with Pandas DataFrame**
+The function converts the list of transformed records into a pandas.DataFrame, creating a structured, tabular representation of the data. This format is widely used in data workflows for its flexibility and powerful analysis capabilities.
+
+**2. Data Persistence via CSV Export**
+The function saves the DataFrame to a CSV file using df.to_csv(). This makes the data portable and easy to inspect, share, or feed into other tools and systems. Using index=False avoids writing the DataFrame's row index as a column in the CSV, keeping the file clean.
+
+**3. Function Return Value**
+After saving, the function returns the DataFrame, allowing further use in our process (e.g., visualization, validation, or further transformation).

@@ -4,6 +4,24 @@ It generates random sample data, processes it in chunks (batches), applies a sim
 
 ![image](https://github.com/user-attachments/assets/abf8f61f-beca-4662-8d8f-a4f0ea093cae)
 
+### Function Overview
+
+- **`generate_mock_data(num_records)`**  
+  Creates a list of mock records, each with a random `id` and `value`. This simulates incoming raw data.
+
+- **`process_in_batches(data, batch_size)`**  
+  Splits the full dataset into smaller chunks (batches) of size `batch_size` using a generator.
+
+- **`transform_data(batch)`**  
+  Transforms each record in a batch by adding a new field `transformed_value` (`value × 1.1`).
+
+- **`load_data(batch)`**  
+  Simulates loading the transformed records into a database by printing them to the console.
+
+- **`main()`**  
+  Orchestrates the ETL flow: generates data, processes it in batches, transforms each batch, and "loads" it.
+
+
 ```python
 import random
 import uuid
@@ -19,7 +37,7 @@ def generate_sample_data():
   return data
 ```
 
-## Understanding the Sample Data Generator Function
+#### Understanding the Sample Data Generator Function
 When building a function to generate sample data, it’s important to consider structure, flexibility, and practical processing needs. Here's a breakdown of the design choices we made:
 
 **1. Define the Data Structure**

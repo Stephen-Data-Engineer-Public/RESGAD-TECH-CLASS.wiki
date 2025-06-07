@@ -20,7 +20,7 @@ It generates random sample data, processes it in chunks (batches), applies a sim
 
 - **`main()`**  
   Orchestrates the ETL flow: generates data, processes it in batches, transforms each batch, and "loads" it.
-
+------
 ### **Generate Sample Data Function**
 
 ```python
@@ -54,7 +54,7 @@ A simple `for` loop runs for the requested number of records, appending newly cr
 
 **5. Function Purpose**
 This function acts as a lightweight simulated data source, useful for testing data pipelines, practicing batch processing, and experimenting with transformation logic without relying on external databases.
-
+------
 ### **Process Data in Batches**
 
 ```python

@@ -29,8 +29,4 @@ We use a list to collect all generated records.
 A for loop runs num_records times, generating a new dictionary during each iteration. This record is then appended to the list, building our dataset step-by-step.
 
 **5. Function Purpose: Simulating a Lightweight Data Source**
-Think of this function as a sample database. It simulates structured data that you can use for:
-
-- Testing transformation logic
-- Experimenting with batch processing
-- Practicing data loading techniques
+Think of this function as a sample database. It simulates structured data that you can use for: Testing transformation logic; Experimenting with batch processing; Practicing data loading techniques.

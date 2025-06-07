@@ -142,7 +142,8 @@ def main():
     return df
 ```
 
-**Design Considerations for main Function**
+**Design Considerations for main Function: **
+
 **1. Pipeline Coordination**
 The main() function serves as the central controller for the ETL (Extract → Transform → Load) process. It organizes the execution flow, making the script modular, readable, and maintainable.
 

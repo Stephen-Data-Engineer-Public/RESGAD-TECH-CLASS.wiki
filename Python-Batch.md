@@ -1,3 +1,7 @@
+# Batch Processing using Python!
+This example demonstrates a basic ETL (Extract, Transform, Load) process using batch ingestion in Python.
+It generates random sample data, processes it in chunks (batches), applies a simple transformation to each record, and loads the results into a Pandas DataFrame for display.
+
 ![image](https://github.com/user-attachments/assets/abf8f61f-beca-4662-8d8f-a4f0ea093cae)
 
 

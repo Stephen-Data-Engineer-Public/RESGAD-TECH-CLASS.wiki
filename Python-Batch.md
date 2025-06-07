@@ -67,3 +67,12 @@ A for loop runs num_records times, generating a new dictionary during each itera
 Think of this function as a sample database. It simulates structured data that you can use for: Testing transformation logic; Experimenting with batch processing; Practicing data loading techniques.
 
 ### **Process Data in Batches**
+
+```python
+import time
+
+def process_data(data, batch_size):
+  for i in range(0, len(data), batch_size):
+    yield data[i:i + batch_size]
+    time.sleep(2)
+```

@@ -6,7 +6,7 @@ It generates random sample data, processes it in chunks (batches), applies a sim
 
 ### Below is a high-level overview of the key functions used in this ETL pipeline:
 
-- **`generate_mock_data(num_records)`**  
+- **`generate_sample_data(num_records)`**  
   Creates a list of mock records, each with a random `id` and `value`. This simulates incoming raw data.
 
 - **`process_in_batches(data, batch_size)`**  
@@ -21,6 +21,7 @@ It generates random sample data, processes it in chunks (batches), applies a sim
 - **`main()`**  
   Orchestrates the ETL flow: generates data, processes it in batches, transforms each batch, and "loads" it.
 
+#### Generate Sample Data Function
 
 ```python
 import random
@@ -36,8 +37,7 @@ def generate_sample_data():
     data.append(record)
   return data
 ```
-
-#### Understanding the Sample Data Generator Function
+*Understanding the Sample Data Generator Function*
 When building a function to generate sample data, it’s important to consider structure, flexibility, and practical processing needs. Here's a breakdown of the design choices we made:
 
 **1. Define the Data Structure**

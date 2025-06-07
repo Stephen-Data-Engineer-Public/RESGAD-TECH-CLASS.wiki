@@ -44,13 +44,13 @@ When building a function to generate sample data, it’s important to consider s
 Each data record is represented as a Python dictionary, storing key-value pairs. This mirrors tabular data with named columns, making records self-describing and easy to manipulate or convert.
 
 **2. Flexible Record Count**
-The function accepts a num_records parameter, allowing you to specify how many records to generate. We enforce a cap of 200 records to keep resource usage reasonable.
+The function accepts a `num_records` parameter, allowing you to specify how many records to generate. We enforce a cap of 200 records to keep resource usage reasonable.
 
 **3. Using a List as a Container**
 All generated records are stored in a list, which maintains order and facilitates iteration, slicing, and batch processing — crucial for downstream tasks like transformation or loading.
 
 **4. Record Generation Loop**
-A simple for loop runs for the requested number of records, appending newly created dictionaries to the list, progressively building the dataset.
+A simple `for` loop runs for the requested number of records, appending newly created dictionaries to the list, progressively building the dataset.
 
 **5. Function Purpose**
 This function acts as a lightweight simulated data source, useful for testing data pipelines, practicing batch processing, and experimenting with transformation logic without relying on external databases.

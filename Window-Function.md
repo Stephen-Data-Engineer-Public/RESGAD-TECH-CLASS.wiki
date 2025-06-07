@@ -73,10 +73,3 @@ This shows every employee, plus their rank within their department—without col
 The query first gathers data (**_FROM_**), filters rows (**_WHERE_**), groups data (**_GROUP BY_**), and then computes values (**_SELECT_**).
 
 Window functions only appear during the "compute" step, so trying to use them earlier is like asking for the result of a calculation before it’s been done.
-
-### Types of Window Functions
- The windowing functions can be divided into several types:
-- **Ranking functions:** This type of function adds a ranking for each row or divides the rows into buckets.
-- **Window aggregates:** This function allows you to calculate summary values in a nonaggregated query.
-- **Accumulating aggregates:** Enables the calculation of moving calculations like running totals.
-- **Analytic functions:** Several new scalar functions, four of which are almost magical!

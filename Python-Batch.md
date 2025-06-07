@@ -38,7 +38,7 @@ def generate_sample_data():
     data.append(record)
   return data
 ```
-**Sample Data Generator Function Design Considerations:**
+**Design Considerations for Sample Data Generator Function:**
 When building a function to generate sample data, it’s important to consider structure, flexibility, and practical processing needs. Here's a breakdown of the design choices we made:
 
 **1. Data Structure Choice**
@@ -67,3 +67,13 @@ def process_data(data, batch_size):
     yield data[i:i + batch_size]
     time.sleep(2)
 ```
+**Design Considerations for Process Data in Batches Function :** 
+
+**1. Batch Processing Logic**
+The function splits the input data into smaller chunks (batches) of size batch_size using slicing within a `for` loop. This approach enables handling large datasets in manageable pieces, improving memory efficiency and allowing incremental processing.
+
+**2. Use of a Generator (yield)**
+Instead of returning all batches at once, the function yields one batch at a time. This lazy evaluation means the caller processes data batch-by-batch, which is ideal for data pipelines or situations where full dataset loading isn’t practical.
+
+**3. Introducing Delays with time.sleep(2)**
+After yielding each batch, the function pauses for 2 seconds using `time.sleep(2)`. This simulates realistic batch processing scenarios where data might be received or processed at intervals.

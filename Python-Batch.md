@@ -140,6 +140,9 @@ def main():
         whole_data.extend(result)
     df = load_data(whole_data)
     return df
+
+df = main()
+display(df)
 ```
 
 **Design Considerations for main Function:**
@@ -159,9 +162,6 @@ Once all data is transformed, whole_data is passed to load_data() for conversion
 
 
 
-
-Separation of Concerns
+**Final Consideration:**
 By delegating each step to its own function (generate_sample_data, process_data, transform_data, load_data), main() promotes a clean and modular design. This makes the codebase easier to test, debug, and scale.
 
-Immediate Execution & Display
-After calling main(), the resulting DataFrame df is displayed, making the flow end-to-end and interactive — especially useful in Jupyter or exploratory environments.

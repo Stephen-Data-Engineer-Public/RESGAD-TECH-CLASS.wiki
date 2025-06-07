@@ -77,3 +77,30 @@ Instead of returning all batches at once, the function yields one batch at a tim
 
 **3. Introducing Delays with time.sleep(2)**
 After yielding each batch, the function pauses for 2 seconds using `time.sleep(2)`. This simulates realistic batch processing scenarios where data might be received or processed at intervals.
+
+------
+### **Transform Data Function**
+
+```python
+def transform_data(batch):
+    transformed_batch = []
+    for record in batch:
+        transformed_record = {
+            'id': record['id'],
+            'value': record['value'],
+            'transformed_value': record['value'] * 1.1
+        }
+        transformed_batch.append(transformed_record)
+    return transformed_batch
+```
+
+**Design Considerations for transform data Function:**
+
+**1. Batch-Based Transformation**
+The function accepts a batch (a list of records) and processes each record individually. This design supports incremental data processing, making it suitable for use with streamed or chunked data.
+
+**2. Record-Level Processing**
+Each record is represented as a dictionary. The function creates a new transformed dictionary for each record to keep the original data immutable and avoid side effects.
+
+**3. Calculated Field Addition**
+The transformation adds a new field, 'transformed_value', which is computed as the original 'value' multiplied by 1.1. This illustrates how derived data or feature engineering can be integrated into the pipeline.

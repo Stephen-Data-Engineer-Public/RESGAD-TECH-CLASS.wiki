@@ -37,7 +37,7 @@ def generate_sample_data():
     data.append(record)
   return data
 ```
-*Understanding the Sample Data Generator Function*
+**Understanding the Sample Data Generator Function:**
 When building a function to generate sample data, it’s important to consider structure, flexibility, and practical processing needs. Here's a breakdown of the design choices we made:
 
 **1. Define the Data Structure**

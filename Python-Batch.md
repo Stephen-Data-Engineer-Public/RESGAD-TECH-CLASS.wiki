@@ -40,31 +40,20 @@ def generate_sample_data():
 **Understanding the Sample Data Generator Function:**
 When building a function to generate sample data, it’s important to consider structure, flexibility, and practical processing needs. Here's a breakdown of the design choices we made:
 
-**1. Define the Data Structure**
-We represent each individual data record as a dictionary in Python.
-**Why a dictionary?**
+**1. Data Structure Choice**
+Each data record is represented as a Python dictionary, storing key-value pairs. This mirrors tabular data with named columns, making records self-describing and easy to manipulate or convert.
 
-- A dictionary allows us to store key-value pairs, making the data self-describing like column name and value in tabular formats.
-- Each field (e.g., 'id', 'value') has a label (the key), which makes the data easier to work with when analyzing, transforming, or loading it into other systems.
+**2. Flexible Record Count**
+The function accepts a num_records parameter, allowing you to specify how many records to generate. We enforce a cap of 200 records to keep resource usage reasonable.
 
-**2. Determine the Number of Records**
-The function accepts a num_records parameter so the number of records is flexible. This allows you to generate as little or as much data as needed (within reason).
+**3. Using a List as a Container**
+All generated records are stored in a list, which maintains order and facilitates iteration, slicing, and batch processing — crucial for downstream tasks like transformation or loading.
 
-To prevent performance issues, we include a limit of 200 records. This ensures the function remains lightweight and manageable.
+**4. Record Generation Loop**
+A simple for loop runs for the requested number of records, appending newly created dictionaries to the list, progressively building the dataset.
 
-**3. Use a Container to Hold Records**
-We use a list to collect all generated records.
-**Why a list?**
-
-- A list is ideal for holding an ordered sequence of items — in this case, dictionaries.
-- It allows easy iteration over the records, which is essential for batch processing.
-- Lists support standard Python operations for slicing, batching, and indexing — useful when you want to process data in chunks (e.g., 50 records at a time).
-
- **4. Loop to Populate the Container**
-A for loop runs num_records times, generating a new dictionary during each iteration. This record is then appended to the list, building our dataset step-by-step.
-
-**5. Function Purpose: Simulating a Lightweight Data Source**
-Think of this function as a sample database. It simulates structured data that you can use for: Testing transformation logic; Experimenting with batch processing; Practicing data loading techniques.
+**5. Function Purpose**
+This function acts as a lightweight simulated data source, useful for testing data pipelines, practicing batch processing, and experimenting with transformation logic without relying on external databases.
 
 ### **Process Data in Batches**
 

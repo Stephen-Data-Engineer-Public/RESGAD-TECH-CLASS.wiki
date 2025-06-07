@@ -4,7 +4,20 @@ It generates random sample data, processes it in chunks (batches), applies a sim
 
 ![image](https://github.com/user-attachments/assets/abf8f61f-beca-4662-8d8f-a4f0ea093cae)
 
+```python
+import random
+import uuid
 
+def generate_sample_data():
+  data = []
+  for i in range(100):
+    record = {
+        "id": str(uuid.uuid4()),
+        "value": random.random()            
+    }
+    data.append(record)
+  return data
+```
 
 ## Understanding the Sample Data Generator Function
 When building a function to generate sample data, it’s important to consider structure, flexibility, and practical processing needs. Here's a breakdown of the design choices we made:

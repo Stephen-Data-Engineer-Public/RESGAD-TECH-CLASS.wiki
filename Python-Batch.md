@@ -65,3 +65,5 @@ A for loop runs num_records times, generating a new dictionary during each itera
 
 **5. Function Purpose: Simulating a Lightweight Data Source**
 Think of this function as a sample database. It simulates structured data that you can use for: Testing transformation logic; Experimenting with batch processing; Practicing data loading techniques.
+
+### **Process Data in Batches**

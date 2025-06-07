@@ -128,3 +128,39 @@ The function saves the DataFrame to a CSV file using df.to_csv(). This makes the
 
 **3. Function Return Value**
 After saving, the function returns the DataFrame, allowing further use in our process (e.g., visualization, validation, or further transformation).
+
+------
+### **The main Function**
+
+```python
+def main():
+    whole_data = []
+    for batch in process_data(data, batch_size):
+        result = transform_data(batch)
+        whole_data.extend(result)
+    df = load_data(whole_data)
+    return df
+```
+
+**Design Considerations for main Function**
+**1. Pipeline Coordination**
+The main() function serves as the central controller for the ETL (Extract → Transform → Load) process. It organizes the execution flow, making the script modular, readable, and maintainable.
+
+**2. Batch-Oriented Processing**
+Data is processed in batches via process_data(), which helps simulate real-world scenarios where data arrives or is processed incrementally. This design improves scalability and mirrors production workflows.
+
+**3. Incremental Aggregation**
+Instead of processing everything at once, transformed results are accumulated in whole_data using .extend(). This keeps the transformation step efficient and memory-aware.
+
+**4. Final Loading Step**
+Once all data is transformed, whole_data is passed to load_data() for conversion to a structured format (DataFrame) and optional persistence (e.g., to CSV). Returning the DataFrame allows flexibility for downstream tasks like visualization or further processing.
+
+
+
+
+
+Separation of Concerns
+By delegating each step to its own function (generate_sample_data, process_data, transform_data, load_data), main() promotes a clean and modular design. This makes the codebase easier to test, debug, and scale.
+
+Immediate Execution & Display
+After calling main(), the resulting DataFrame df is displayed, making the flow end-to-end and interactive — especially useful in Jupyter or exploratory environments.

@@ -1,7 +1,8 @@
 # Dictionaries
 
 ## Overview
-A dictionary is a collection of key-value pairs. Keys must be unique and immutable. Values can be any type.
+A **dictionary** stores a collection of key-value pairs, where key and value are Python **objects**(such as strings, numbers, dictionaries, lists, etc. Almost everything in Python is an object). In other programming languages they're referred to as associative arrays or hashes.
+> Quick explanation what we mean by associative arrays and hashes: 
 
 ---
 

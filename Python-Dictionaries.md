@@ -12,6 +12,8 @@ key = [1, 2, 3]   # a list (unhashable)
 print(hash(key))  # Raises TypeError
 ```
 What this means is that, you can use a tuple as a key in a dictionary, but you cannot use a list as a key.
+
+
 ---
 
 ## Dictionary Usage

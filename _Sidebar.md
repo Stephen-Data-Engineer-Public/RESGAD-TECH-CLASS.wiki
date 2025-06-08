@@ -9,4 +9,4 @@
 - [[Data Ingestion: Batch: Python|Python Batch]]
 - [[Data Ingestion: Batch: SQL|SQL Batch]]
 - [[Python Data Structure]]
-- [[Python Data Structure: Dictionaries|Python - Dictionaries]]
+- [[Python Data Structure: Dictionaries|Python Dictionaries]]

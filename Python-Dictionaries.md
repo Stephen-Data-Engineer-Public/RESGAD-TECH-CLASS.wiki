@@ -3,6 +3,14 @@
 ## Overview
 A **dictionary** stores a collection of key-value pairs, where key and value are Python **objects**—this includes strings, numbers, lists, dictionaries, and more (since nearly everything in Python is an object). In other programming languages they're referred to as associative arrays or hashes.
 > Quick explanation what we mean by associative arrays and hashes: Associative arrays or hashes rely on hashable keys, It means the key has a fixed identity, meaning its value (the key itself) is immutable and has a stable hash code—an internal identifier under the hood used to quickly locate the associated value in the dictionary. This allows efficient lookups, even if the value itself is not hashable.
+```python
+key = (1, 2, 3)   # a tuple (hashable)
+print(hash(key))
+
+
+key = [1, 2, 3]   # a list (unhashable)
+print(hash(key))  # Raises TypeError
+```
 ---
 
 ## Dictionary Usage

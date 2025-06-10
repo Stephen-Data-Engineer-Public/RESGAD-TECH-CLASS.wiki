@@ -10,3 +10,4 @@
 - [[Data Ingestion: Batch: SQL|SQL Batch]]
 - [[Python Data Structure]]
 - [[Python Data Structure: Dictionaries|Python Dictionaries]]
+- [[Python Basics: Classes|Python Classes]]

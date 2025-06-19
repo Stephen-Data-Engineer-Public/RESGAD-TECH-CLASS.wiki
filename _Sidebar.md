@@ -11,3 +11,4 @@
 - [[Python Data Structure]]
 - [[Python Data Structure: Dictionaries|Python Dictionaries]]
 - [[Python Basics: Classes|Python Classes]]
+- [[Python Plotting and Visualization: Plotting with Pandas and Seaborn|Plotting with Pandas and seaborn]]
